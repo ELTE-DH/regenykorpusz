@@ -61,14 +61,14 @@ The folder contains the level1 and level2 files with headers in the format of [E
 
 # Contributors:
 
-- [Tímea Borbála Bajzát](https://github.com/bajzattimi)
-- [Gábor Palkó](https://github.com/gaborpalko)
-- [Péter Horváth](https://github.com/horvathpeti99)
-- Bence Vétek
-- Emma Takács
-- [Zsófia Fellegi](https://github.com/zsofiafellegi)
-- [Balázs Indig](https://github.com/dlazesz)
-- [Bence Vida](https://github.com/VidaBence)
+- [Tímea Borbála Bajzát](https://github.com/bajzattimi) (data model, data collection, data curation)
+- [Péter Horváth](https://github.com/horvathpeti99) (automatic grammatical annotation, data validation, data model)
+- Bence Vétek (data collection, data curation)
+- Emma Takács (data collection, data curation)
+- [Zsófia Fellegi](https://github.com/zsofiafellegi) (data model)
+- [Balázs Indig](https://github.com/dlazesz) (automatic grammatical annotation)
+- [Bence Vida](https://github.com/VidaBence) (data curation)
+- [Gábor Palkó](https://github.com/gaborpalko) (corpus design, data model, project leadership)
 
 # License:
 
